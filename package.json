@@ -1,0 +1,23 @@
+{
+  "name": "bizra-unified-ecosystem",
+  "version": "1.0.0",
+  "description": "BIZRA Unified Ecosystem - Complete AI Operating System",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "deploy": "npm run deploy --workspaces"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BizraInfo/bizra-unified-ecosystem.git"
+  },
+  "keywords": ["ai", "blockchain", "decentralized", "agentic", "synthesis"],
+  "author": "BIZRA",
+  "license": "SEE LICENSE IN LICENSE.md"
+}
